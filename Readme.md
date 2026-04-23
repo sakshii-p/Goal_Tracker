@@ -298,7 +298,7 @@ Possible improvements:
 ![Add Goal](screenshots/Screenshot2026-04-24020826.png)
 ![Add Goal](screenshots/Screenshot2026-04-24020843.png)
 ### Dashboard
-![Dashboard](screenshots/Screenshot2026-04-24020903.png.png)
+![Dashboard](screenshots/Screenshot2026-04-24020903.png)
 
 ---
 
