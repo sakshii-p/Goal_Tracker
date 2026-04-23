@@ -293,12 +293,12 @@ Possible improvements:
 
 ## Screenshots
 ### Home Page
-![Home Page](screenshots/Screenshot 2026-04-24 020303.png)
+![Home Page](screenshots/Screenshot2026-04-24020303.png)
 ### Add Goal Form
-![Add Goal](screenshots/Screenshot 2026-04-24 020826.png)
-![Add Goal](screenshots/Screenshot 2026-04-24 020843.png)
+![Add Goal](screenshots/Screenshot2026-04-24020826.png)
+![Add Goal](screenshots/Screenshot2026-04-24020843.png)
 ### Dashboard
-![Dashboard](screenshots/Screenshot 2026-04-24 020903.png.png)
+![Dashboard](screenshots/Screenshot2026-04-24020903.png.png)
 
 ---
 
